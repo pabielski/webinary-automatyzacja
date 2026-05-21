@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-ink: #0b2845;
+  --color-ink-soft: #102f4f;
+  --color-brand-orange: #f26121;
+  --color-brand-orange-dark: #d9521a;
+  --color-brand-green: #15a862;
+  --color-brand-green-dark: #108851;
+  --color-paper: #fbfaf7;
+  --color-paper-warm: #fff7f0;
+  --color-paper-mint: #f2fbf6;
+
+  /* Typography */
+  --font-jakarta: var(--next-font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-poppins: var(--next-font-poppins), "Poppins", system-ui, sans-serif;
+
+  /* Shadows */
+  --shadow-soft: 0 1px 2px rgba(11, 40, 69, 0.04), 0 8px 24px rgba(11, 40, 69, 0.06);
+  --shadow-card: 0 1px 3px rgba(11, 40, 69, 0.05), 0 20px 40px -20px rgba(11, 40, 69, 0.18);
+  --shadow-cta: 0 10px 24px -10px rgba(242, 97, 33, 0.6);
+  --shadow-cta-green: 0 10px 24px -10px rgba(21, 168, 98, 0.55);
+
+  /* Keyframes for accordion */
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from { height: 0; }
+    to { height: var(--radix-accordion-content-height); }
+  }
+  @keyframes accordion-up {
+    from { height: var(--radix-accordion-content-height); }
+    to { height: 0; }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+
+  body {
+    font-family: var(--font-poppins);
+    font-weight: 300;
+    color: var(--color-ink);
+    background-color: var(--color-paper);
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-jakarta);
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .hero-mesh {
+    background:
+      radial-gradient(60% 80% at 8% 12%, rgba(21, 168, 98, 0.18) 0%, transparent 60%),
+      radial-gradient(50% 70% at 100% 0%, rgba(242, 97, 33, 0.16) 0%, transparent 55%),
+      radial-gradient(60% 60% at 95% 95%, rgba(242, 97, 33, 0.1) 0%, transparent 60%),
+      radial-gradient(45% 55% at 0% 100%, rgba(21, 168, 98, 0.1) 0%, transparent 60%),
+      #fbfaf7;
+  }
+
+  .hairline {
+    background: linear-gradient(90deg, transparent, rgba(11, 40, 69, 0.12), transparent);
+    height: 1px;
+  }
+
+  .eyebrow {
+    font-family: var(--font-jakarta);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #5c6b7e;
+  }
+
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .err-num {
+    font-family: var(--font-jakarta);
+    font-weight: 800;
+    font-size: clamp(140px, 22vw, 280px);
+    line-height: 0.9;
+    letter-spacing: -0.06em;
+    color: var(--color-ink);
+  }
+
+  .drift {
+    animation: drift 5s ease-in-out infinite;
+  }
+
+  .drift-slow {
+    animation: drift-slow 7s ease-in-out infinite;
+  }
+
+  @keyframes drift {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+
+  @keyframes drift-slow {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+}

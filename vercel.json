@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/pl/jak-zautomatyzowac-rutynowe-prace-w-hotelu-i-odciazyc-recepcje/",
+      "permanent": true
+    },
+    {
+      "source": "/pl",
+      "destination": "/pl/jak-zautomatyzowac-rutynowe-prace-w-hotelu-i-odciazyc-recepcje/",
+      "permanent": true
+    }
+  ]
+}

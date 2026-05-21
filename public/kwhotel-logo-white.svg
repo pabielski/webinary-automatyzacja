@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" fill="none">
+  <g>
+    <path d="M4 40 L18 16 L30 32 L38 22 L52 40 Z" fill="#F26121"/>
+    <path d="M22 40 L34 18 L46 34 L52 28 L62 40 Z" fill="#15A862"/>
+  </g>
+  <text x="72" y="38" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" letter-spacing="-0.02em">KWHotel</text>
+</svg>

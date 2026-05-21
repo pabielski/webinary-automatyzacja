@@ -1,0 +1,9 @@
+# KWHotel Webinary — statyczny hosting (Apache)
+# Wgraj cały folder out/ na serwer. Ten plik trafi do out/.htaccess po buildzie.
+
+# Przekierowania na stronę webinaru (kanoniczny URL)
+RedirectMatch 301 ^/?$ /pl/jak-zautomatyzowac-rutynowe-prace-w-hotelu-i-odciazyc-recepcje/
+RedirectMatch 301 ^/pl/?$ /pl/jak-zautomatyzowac-rutynowe-prace-w-hotelu-i-odciazyc-recepcje/
+
+# Strona błędu 404 (generowana przez next build jako out/404.html)
+ErrorDocument 404 /404.html
